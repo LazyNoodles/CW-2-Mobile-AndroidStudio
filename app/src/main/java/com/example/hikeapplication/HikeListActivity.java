@@ -338,7 +338,6 @@ public class HikeListActivity extends AppCompatActivity {
         intent.putExtra("EDIT_MODE", true);
         intent.putExtra("HIKE_ID", hike.getId());
         startActivity(intent);
-        finish(); // Close list screen
     }
 
     private void viewStatistics() {
@@ -355,3 +354,4 @@ public class HikeListActivity extends AppCompatActivity {
         }
     }
 }
+
